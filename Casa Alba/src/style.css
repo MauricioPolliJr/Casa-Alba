@@ -1,0 +1,229 @@
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background-color: #fbf8f4;
+    color: #2a2a26;
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3,
+.navbar-brand {
+    font-family: Georgia, serif;
+    font-weight: normal;
+}
+
+h2 {
+    font-size: 40px;
+    margin-bottom: 16px;
+}
+
+.etiqueta {
+    font-size: 13px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #c98f82;
+    font-weight: bold;
+}
+
+.botao-principal {
+    background-color: #c98f82;
+    color: white;
+    border: none;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 12px 28px;
+}
+
+.botao-principal:hover {
+    background-color: #33402f;
+    color: white;
+}
+
+#menu {
+    padding: 16px 0;
+    transition: background-color 0.4s;
+}
+
+#menu.menu-escuro {
+    background-color: #33402f;
+    padding: 8px 0;
+}
+
+.navbar-brand {
+    font-size: 26px;
+    letter-spacing: 1px;
+}
+
+.navbar-brand span {
+    color: #c98f82;
+}
+
+.nav-link {
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.hero {
+    position: relative;
+    height: 100vh;
+    min-height: 560px;
+    background-color: #33402f;
+    color: white;
+    text-align: center;
+}
+
+.hero-foto {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.45);
+}
+
+.hero-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 90%;
+    max-width: 760px;
+    z-index: 2;
+}
+
+.hero-texto h1 {
+    font-size: 56px;
+}
+
+.hero-texto .etiqueta {
+    color: #e8c5bc;
+}
+
+.secao {
+    padding: 80px 0;
+}
+
+.fundo-claro {
+    background-color: #f1e9e0;
+}
+
+.fundo-escuro {
+    background-color: #33402f;
+    color: white;
+}
+
+.fundo-escuro .list-group-item {
+    background-color: transparent;
+    color: white;
+    border-color: #5a6655;
+}
+
+.foto-noiva {
+    width: 100%;
+    height: 100%;
+    min-height: 380px;
+    object-fit: cover;
+    object-position: center 18%;
+    display: block;
+}
+
+.card-numero {
+    border: none;
+    background-color: #f1e9e0;
+}
+
+.card-numero strong {
+    display: block;
+    font-family: Georgia, serif;
+    font-size: 32px;
+    color: #c98f82;
+}
+
+.card-numero span {
+    font-size: 14px;
+}
+
+.card-servico {
+    border: none;
+    border-radius: 0;
+    height: 100%;
+}
+
+.card-servico .categoria {
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: #8a9a86;
+    font-weight: bold;
+}
+
+.card-servico .preco {
+    font-family: Georgia, serif;
+    font-size: 18px;
+    color: #33402f;
+}
+
+.botao-filtro {
+    border: 1px solid #33402f;
+    color: #33402f;
+    border-radius: 0;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.botao-filtro:hover,
+.botao-filtro.ativo {
+    background-color: #33402f;
+    color: white;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: #8a9a86;
+    box-shadow: 0 0 0 4px #d5dcd3;
+}
+
+footer {
+    background-color: #33402f;
+    color: #dfe5db;
+}
+
+@media (max-width: 991px) {
+    #menu .navbar-collapse {
+        background-color: #33402f;
+        padding: 16px;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    h2 {
+        font-size: 30px;
+    }
+
+    .hero-texto h1 {
+        font-size: 36px;
+    }
+
+    .secao {
+        padding: 56px 0;
+    }
+}
+
